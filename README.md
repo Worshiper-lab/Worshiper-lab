@@ -31,7 +31,15 @@ const builder = {
 - 🌱 Learning in public through practical, open-source projects
 - 🤝 Open to thoughtful collaboration on AI tools and developer products
 
-## Featured project
+## Featured projects
+
+<a href="https://github.com/Worshiper-lab/repojourney">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Worshiper-lab&repo=repojourney&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE&text_color=64748B" alt="RepoJourney repository card" />
+</a>
+
+**RepoJourney** turns a repository into an interactive, evidence-linked map of real user journeys — from interface to API, domain logic, and data.
+
+[Explore RepoJourney →](https://github.com/Worshiper-lab/repojourney)
 
 <a href="https://github.com/Worshiper-lab/xingyue-housekeeping-platform">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Worshiper-lab&repo=xingyue-housekeeping-platform&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE&text_color=64748B" alt="Xingyue Housekeeping Platform repository card" />
